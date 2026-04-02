@@ -1,0 +1,114 @@
+{
+    "products": [],
+    "events": [
+        {
+            "event": "puberty",
+            "income": 13000,
+            "worker_cost": 2000,
+            "product_cost": 1500,
+            "gas_cost": 1000,
+            "transport_cost": 500,
+            "profit": 8000
+        },
+        {
+            "event": "marriage",
+            "date": "2026-04-02",
+            "income": 12000,
+            "worker_cost": 3000,
+            "product_cost": 3000,
+            "gas_cost": 500,
+            "transport_cost": 500,
+            "profit": 5000
+        }
+    ],
+    "bills": [
+        {
+            "customer": "",
+            "mobile": "",
+            "items": [
+                {
+                    "item": "idly",
+                    "qty": 100,
+                    "price": 5,
+                    "total": 500
+                },
+                {
+                    "item": "dosa",
+                    "qty": 50,
+                    "price": 30,
+                    "total": 1500
+                },
+                {
+                    "item": "pongal",
+                    "qty": 15,
+                    "price": 50,
+                    "total": 750
+                }
+            ],
+            "total": 2750
+        },
+        {
+            "customer": "",
+            "mobile": "",
+            "items": [
+                {
+                    "item": "idly",
+                    "qty": 100,
+                    "price": 5,
+                    "total": 500
+                },
+                {
+                    "item": "dosa",
+                    "qty": 50,
+                    "price": 30,
+                    "total": 1500
+                },
+                {
+                    "item": "pongal",
+                    "qty": 15,
+                    "price": 50,
+                    "total": 750
+                }
+            ],
+            "total": 2750
+        },
+        {
+            "customer": "gopal",
+            "mobile": "",
+            "items": [
+                {
+                    "item": "idly",
+                    "qty": 30,
+                    "price": 5,
+                    "total": 150
+                },
+                {
+                    "item": "dosa",
+                    "qty": 15,
+                    "price": 30,
+                    "total": 450
+                },
+                {
+                    "item": "pongal",
+                    "qty": 10,
+                    "price": 30,
+                    "total": 300
+                }
+            ],
+            "total": 900
+        },
+        {
+            "customer": "gopala krishnan",
+            "mobile": "",
+            "items": [
+                {
+                    "item": "idly",
+                    "qty": 15,
+                    "price": 5,
+                    "total": 75
+                }
+            ],
+            "total": 75
+        }
+    ]
+}
